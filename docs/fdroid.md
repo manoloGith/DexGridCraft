@@ -51,8 +51,8 @@ Builds:
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9.]+$
-CurrentVersion: 0.3.1
-CurrentVersionCode: 6
+CurrentVersion: 0.3.2
+CurrentVersionCode: 7
 ```
 
 Puntos que la revisión de F-Droid mirará:
