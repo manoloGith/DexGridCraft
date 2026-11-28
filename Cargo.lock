@@ -1014,6 +1014,7 @@ name = "craft-android"
 version = "0.1.0"
 dependencies = [
  "android_logger",
+ "craft-files",
  "eframe",
  "egui",
  "jni",
@@ -1100,6 +1101,17 @@ dependencies = [
  "chrono",
  "craft-xml",
  "kurbo",
+ "log",
+ "serde",
+]
+
+[[package]]
+name = "craft-files"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "egui",
+ "fs4",
  "log",
  "serde",
 ]
@@ -1786,7 +1798,7 @@ checksum = "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e"
 
 [[package]]
 name = "dexgridcraft"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "craft-android",
  "eframe",
@@ -2447,6 +2459,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf"
 dependencies = [
  "percent-encoding",
+]
+
+[[package]]
+name = "fs4"
+version = "1.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7e72ed92b67c146290f88e9c89d60ca163ea417a446f61ffd7b72df3e7f1dfd5"
+dependencies = [
+ "rustix 1.1.6",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
