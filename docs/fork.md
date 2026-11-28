@@ -2,7 +2,7 @@
 
 `upstream/` es un submódulo de **[manoloGith/gridcraft](https://github.com/manoloGith/gridcraft)**,
 un fork de `storytold/gridcraft`, en la rama **`dexcraft/android`**: el `main` de upstream (GridCraft
-0.16.0) más dos commits que DexGridCraft necesita en Android.
+0.19.1) más los commits que DexGridCraft necesita en Android:
 
 | Cambio | Por qué |
 |---|---|
