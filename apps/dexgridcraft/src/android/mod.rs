@@ -114,11 +114,10 @@ fn services(answers: Answers, print_dir: Arc<PathBuf>) -> Services {
 fn discover() -> Discover {
     Box::new(|| {
         let (sender, receiver) = std::sync::mpsc::channel();
-        let _ = sender.send(vec![Printer {
-            name: ANDROID_PRINTER.to_owned(),
-            label: "Android printing (choose the printer next)".to_owned(),
-            default: true,
-        }]);
+        let mut printer = Printer::new(ANDROID_PRINTER).label("Android printing (choose the printer next)").is_default(true);
+        // Android's print dialog decides copies, two-sided and colour.
+        printer.own_dialog = Some("Copies, two-sided and colour are chosen in Android's print dialog.".to_owned());
+        let _ = sender.send(vec![printer]);
         receiver
     })
 }
